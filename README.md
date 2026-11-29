@@ -1,29 +1,31 @@
-# Autodesk pour Claude
+# Autodesk for Claude
 
-Le plugin de l'**annuaire de Claude** qui relie Claude Desktop ou Claude Code aux plug-ins **Claude Assistant** d'Autodesk : Claude parle directement au dessin AutoCAD (puis au modèle Revit) ouvert sur l'ordinateur de l'utilisateur.
+**English** · [Français](README.fr.md)
 
-> **État : prévu.** Ce plugin vient après la version 1 du plug-in AutoCAD ([ClaudeAssistant-forAutocad](https://github.com/Aggio-Labs/ClaudeAssistant-forAutocad)) et la réponse d'Anthropic sur les conditions d'utilisation. Ce dépôt est réservé pour lui.
+The **Claude directory** plugin that connects Claude Desktop or Claude Code to the Autodesk **Claude Assistant** plug-ins: Claude talks directly to the AutoCAD drawing (then the Revit model) open on the user's computer.
 
-## Ce qui est prévu
+> **Status: planned.** This plugin comes after version 1 of the AutoCAD plug-in ([ClaudeAssistant-forAutocad](https://github.com/Aggio-Labs/ClaudeAssistant-forAutocad)) and Anthropic's answer on the terms of use. This repository is reserved for it.
 
-- **Une référence de serveur par logiciel** : le serveur MCP local du plug-in (`aggiolabs-autocad`, puis `aggiolabs-revit`), atteint par le pont stdio du cœur.
-- **Une skill par logiciel** : comment travailler avec un dessin AutoCAD ou un modèle Revit.
-- **La page de confidentialité.**
+## What is planned
 
-## Sécurité
+- **One server reference per application**: the plug-in's local MCP server (`aggiolabs-autocad`, then `aggiolabs-revit`), reached through the core's stdio bridge.
+- **One skill per application**: how to work with an AutoCAD drawing or a Revit model.
+- **The privacy page.**
 
-Le plug-in doit être installé et ouvert dans AutoCAD ou Revit. La connexion d'un client Claude externe est approuvée par l'utilisateur dans le logiciel, et chaque écriture reste approuvée une à une, comme dans la palette.
+## Security
 
-## La famille Claude Assistant
+The plug-in must be installed and open in AutoCAD or Revit. The connection of an external Claude client is approved by the user in the application, and every write is still approved one by one, as in the palette.
 
-| Dépôt | Rôle |
+## The Claude Assistant family
+
+| Repository | Role |
 |---|---|
-| [ClaudeAssistant-Core](https://github.com/Aggio-Labs/ClaudeAssistant-Core) | Le cœur commun, sans dépendance à un logiciel d'Autodesk |
-| [ClaudeAssistant-forAutocad](https://github.com/Aggio-Labs/ClaudeAssistant-forAutocad) | Le plug-in AutoCAD |
-| [ClaudeAssistant-forRevit](https://github.com/Aggio-Labs/ClaudeAssistant-forRevit) | Le plug-in Revit (plus tard) |
-| [Autodesk-forClaudeAssistant](https://github.com/Aggio-Labs/Autodesk-forClaudeAssistant) | Le plugin de l'annuaire de Claude |
+| [ClaudeAssistant-Core](https://github.com/Aggio-Labs/ClaudeAssistant-Core) | The shared core, independent of any Autodesk software |
+| [ClaudeAssistant-forAutocad](https://github.com/Aggio-Labs/ClaudeAssistant-forAutocad) | The AutoCAD plug-in |
+| [ClaudeAssistant-forRevit](https://github.com/Aggio-Labs/ClaudeAssistant-forRevit) | The Revit plug-in (later) |
+| [Autodesk-forClaudeAssistant](https://github.com/Aggio-Labs/Autodesk-forClaudeAssistant) | The Claude directory plugin |
 
-## Licence
+## License
 
-Copyright © 2026 Aggio Labs. Distribué sous la licence publique générale GNU, version 3 ([GPL v3](LICENSE)) : chacun peut utiliser, modifier et redistribuer ce code, à condition que toute version distribuée reste sous GPL v3 avec son code source.
+Copyright © 2026 Aggio Labs. Released under the GNU General Public License, version 3 ([GPL v3](LICENSE)): anyone may use, modify and redistribute this code, provided that any distributed version stays under GPL v3 with its source code.
 
