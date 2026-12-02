@@ -1,10 +1,10 @@
-# Autodesk pour Claude
+# Connecteur Autodesk pour Claude
 
 [English](README.md) · **Français**
 
-Le plugin de l'**annuaire de Claude** qui relie Claude Desktop ou Claude Code aux plug-ins **Claude Assistant** d'Autodesk : Claude parle directement au dessin AutoCAD (puis au modèle Revit) ouvert sur l'ordinateur de l'utilisateur.
+Le plugin de l'**annuaire de Claude** qui relie Claude Desktop ou Claude Code aux plug-ins Autodesk de l'**Assistant Aggio Labs** : Claude parle directement au dessin AutoCAD (puis au modèle Revit) ouvert sur l'ordinateur de l'utilisateur.
 
-> **État : prévu.** Ce plugin vient après la version 1 du plug-in AutoCAD ([ClaudeAssistant-forAutocad](https://github.com/Aggio-Labs/ClaudeAssistant-forAutocad)) et la réponse d'Anthropic sur les conditions d'utilisation. Ce dépôt est réservé pour lui.
+> **État : prévu.** Ce plugin vient après la version 1 du plug-in AutoCAD ([Assistant-forAutocad](https://github.com/Aggio-Labs/Assistant-forAutocad)) et la réponse d'Anthropic sur les conditions d'utilisation. Ce dépôt est réservé pour lui.
 
 ## Ce qui est prévu
 
@@ -16,14 +16,14 @@ Le plugin de l'**annuaire de Claude** qui relie Claude Desktop ou Claude Code au
 
 Le plug-in doit être installé et ouvert dans AutoCAD ou Revit. La connexion d'un client Claude externe est approuvée par l'utilisateur dans le logiciel, et chaque écriture reste approuvée une à une, comme dans la palette.
 
-## La famille Claude Assistant
+## La famille de l'Assistant Aggio Labs
 
 | Dépôt | Rôle |
 |---|---|
-| [ClaudeAssistant-Core](https://github.com/Aggio-Labs/ClaudeAssistant-Core) | Le cœur commun, sans dépendance à un logiciel d'Autodesk |
-| [ClaudeAssistant-forAutocad](https://github.com/Aggio-Labs/ClaudeAssistant-forAutocad) | Le plug-in AutoCAD |
-| [ClaudeAssistant-forRevit](https://github.com/Aggio-Labs/ClaudeAssistant-forRevit) | Le plug-in Revit (plus tard) |
-| [Autodesk-forClaudeAssistant](https://github.com/Aggio-Labs/Autodesk-forClaudeAssistant) | Le plugin de l'annuaire de Claude |
+| [Assistant-Core](https://github.com/Aggio-Labs/Assistant-Core) | Le cœur commun, sans dépendance à un logiciel d'Autodesk |
+| [Assistant-forAutocad](https://github.com/Aggio-Labs/Assistant-forAutocad) | Le plug-in AutoCAD |
+| [Assistant-forRevit](https://github.com/Aggio-Labs/Assistant-forRevit) | Le plug-in Revit (plus tard) |
+| [AutodeskConnector-forClaude](https://github.com/Aggio-Labs/AutodeskConnector-forClaude) | Le plugin de l'annuaire de Claude |
 
 ## Licence
 
