@@ -2,7 +2,7 @@
 
 **English** · [Français](README.fr.md)
 
-The **Claude directory** plugin that connects Claude Desktop or Claude Code to the Autodesk plug-ins of the **Aggio Labs Assistant**: Claude talks directly to the AutoCAD drawing (then the Revit model) open on the user's computer.
+The **Claude directory** plugin that connects Claude Desktop or Claude Code to the Autodesk plug-ins of **Aggio Assistant**: Claude talks directly to the AutoCAD drawing (then the Revit model) open on the user's computer.
 
 > **Status: planned.** This plugin comes after version 1 of the AutoCAD plug-in ([Assistant-forAutocad](https://github.com/Aggio-Labs/Assistant-forAutocad)) and Anthropic's answer on the terms of use. This repository is reserved for it.
 
@@ -16,7 +16,7 @@ The **Claude directory** plugin that connects Claude Desktop or Claude Code to t
 
 The plug-in must be installed and open in AutoCAD or Revit. The connection of an external Claude client is approved by the user in the application, and every write is still approved one by one, as in the palette.
 
-## The Aggio Labs Assistant family
+## The Aggio Assistant family
 
 | Repository | Role |
 |---|---|
