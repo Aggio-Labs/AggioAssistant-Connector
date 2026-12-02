@@ -1,10 +1,10 @@
-# Autodesk for Claude
+# Autodesk Connector for Claude
 
 **English** · [Français](README.fr.md)
 
 The **Claude directory** plugin that connects Claude Desktop or Claude Code to the Autodesk **Claude Assistant** plug-ins: Claude talks directly to the AutoCAD drawing (then the Revit model) open on the user's computer.
 
-> **Status: planned.** This plugin comes after version 1 of the AutoCAD plug-in ([ClaudeAssistant-forAutocad](https://github.com/Aggio-Labs/ClaudeAssistant-forAutocad)) and Anthropic's answer on the terms of use. This repository is reserved for it.
+> **Status: planned.** This plugin comes after version 1 of the AutoCAD plug-in ([Assistant-forAutocad](https://github.com/Aggio-Labs/Assistant-forAutocad)) and Anthropic's answer on the terms of use. This repository is reserved for it.
 
 ## What is planned
 
@@ -20,10 +20,10 @@ The plug-in must be installed and open in AutoCAD or Revit. The connection of an
 
 | Repository | Role |
 |---|---|
-| [ClaudeAssistant-Core](https://github.com/Aggio-Labs/ClaudeAssistant-Core) | The shared core, independent of any Autodesk software |
-| [ClaudeAssistant-forAutocad](https://github.com/Aggio-Labs/ClaudeAssistant-forAutocad) | The AutoCAD plug-in |
-| [ClaudeAssistant-forRevit](https://github.com/Aggio-Labs/ClaudeAssistant-forRevit) | The Revit plug-in (later) |
-| [Autodesk-forClaudeAssistant](https://github.com/Aggio-Labs/Autodesk-forClaudeAssistant) | The Claude directory plugin |
+| [Assistant-Core](https://github.com/Aggio-Labs/Assistant-Core) | The shared core, independent of any Autodesk software |
+| [Assistant-forAutocad](https://github.com/Aggio-Labs/Assistant-forAutocad) | The AutoCAD plug-in |
+| [Assistant-forRevit](https://github.com/Aggio-Labs/Assistant-forRevit) | The Revit plug-in (later) |
+| [AutodeskConnector-forClaude](https://github.com/Aggio-Labs/AutodeskConnector-forClaude) | The Claude directory plugin |
 
 ## License
 
